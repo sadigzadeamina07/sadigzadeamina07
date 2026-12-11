@@ -46,9 +46,9 @@ const A_Sadigzade = {
 
 ## 🚀 Featured Project
 
-### 💄 GlowBag: Cosmetics Online Store
+### 💄 Charlotte Tilbury Clone: Beauty E-Commerce (Educational Project)
 
-Full-stack e-commerce project: React frontend + a production-style REST API.
+Full-stack clone of the Charlotte Tilbury online store: React + Vite frontend (hero banners, category shop, cart, wishlist, loyalty) and a production-style REST API.
 
 - 🔐 JWT auth with `USER` / `ADMIN` roles
 - 🛒 Cart, wishlist, coupons and orders (stock reserved inside a DB transaction)
